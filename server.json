@@ -1,0 +1,31 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.plainscribe/plainscribe",
+  "title": "PlainScribe",
+  "description": "Transcribe audio, video and YouTube links to text, subtitles, translations and summaries.",
+  "repository": {
+    "url": "https://github.com/btahir/plainscribe-mcp",
+    "source": "github"
+  },
+  "websiteUrl": "https://www.plainscribe.com/developers",
+  "version": "0.1.0",
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "plainscribe-mcp",
+      "version": "0.1.0",
+      "transport": {
+        "type": "stdio"
+      },
+      "environmentVariables": [
+        {
+          "name": "PLAINSCRIBE_API_KEY",
+          "description": "PlainScribe API key, created at https://www.plainscribe.com/profile/api-keys",
+          "isRequired": true,
+          "isSecret": true,
+          "format": "string"
+        }
+      ]
+    }
+  ]
+}
