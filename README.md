@@ -1,3 +1,5 @@
+<img src="assets/logo.png" alt="PlainScribe" width="72" height="72">
+
 # plainscribe-mcp
 
 [![npm](https://img.shields.io/npm/v/plainscribe-mcp)](https://www.npmjs.com/package/plainscribe-mcp)
