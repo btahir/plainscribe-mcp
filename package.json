@@ -1,6 +1,6 @@
 {
   "name": "plainscribe-mcp",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "mcpName": "com.plainscribe/plainscribe",
   "description": "MCP server for PlainScribe: transcribe local audio and video files, file URLs and YouTube links, then get text, subtitles, translations and summaries.",
   "keywords": [
