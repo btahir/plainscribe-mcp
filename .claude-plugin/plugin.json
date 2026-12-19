@@ -1,0 +1,34 @@
+{
+  "name": "plainscribe",
+  "version": "0.1.1",
+  "description": "Transcribe audio, video and YouTube links with PlainScribe, then get the text, SRT or VTT subtitles, a translation or a summary.",
+  "author": {
+    "name": "PlainScribe",
+    "url": "https://www.plainscribe.com"
+  },
+  "homepage": "https://www.plainscribe.com/developers/ai-agents",
+  "repository": "https://github.com/btahir/plainscribe-mcp",
+  "license": "MIT",
+  "keywords": ["transcription", "speech-to-text", "subtitles", "srt", "vtt", "youtube", "translation"],
+  "network": {
+    "hosts": ["www.plainscribe.com", "*.storage.supabase.co", "registry.npmjs.org"]
+  },
+  "userConfig": {
+    "api_key": {
+      "title": "PlainScribe API key",
+      "description": "Create one at https://www.plainscribe.com/profile/api-keys",
+      "type": "string",
+      "sensitive": true,
+      "required": true
+    }
+  },
+  "mcpServers": {
+    "plainscribe": {
+      "command": "npx",
+      "args": ["-y", "plainscribe-mcp@0.1.1"],
+      "env": {
+        "PLAINSCRIBE_API_KEY": "${user_config.api_key}"
+      }
+    }
+  }
+}

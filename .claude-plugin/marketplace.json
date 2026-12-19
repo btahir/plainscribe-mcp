@@ -1,0 +1,17 @@
+{
+  "name": "plainscribe",
+  "owner": {
+    "name": "PlainScribe",
+    "url": "https://www.plainscribe.com"
+  },
+  "metadata": {
+    "description": "PlainScribe plugins for Claude."
+  },
+  "plugins": [
+    {
+      "name": "plainscribe",
+      "source": "./",
+      "description": "Transcribe audio, video and YouTube links with PlainScribe, then get the text, SRT or VTT subtitles, a translation or a summary."
+    }
+  ]
+}

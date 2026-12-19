@@ -20,7 +20,17 @@ The server reads the key from the `PLAINSCRIBE_API_KEY` environment variable. It
 
 ## Install
 
-### Claude Code
+### Claude plugin
+
+The plugin installs this server and a skill that tells Claude when to use it. Needs Claude Code 2.1.275 or newer.
+
+```
+/plugin install plainscribe --marketplace btahir/plainscribe-mcp
+```
+
+Claude asks for your API key when the plugin turns on, and stores it in your system keychain.
+
+### Claude Code, server only
 
 ```bash
 claude mcp add --transport stdio --env PLAINSCRIBE_API_KEY=your_key plainscribe -- npx -y plainscribe-mcp
