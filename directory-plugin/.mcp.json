@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "plainscribe": {
+      "type": "http",
+      "url": "https://www.plainscribe.com/mcp"
+    }
+  }
+}

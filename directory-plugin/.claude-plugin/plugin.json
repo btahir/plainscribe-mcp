@@ -1,0 +1,16 @@
+{
+  "name": "plainscribe",
+  "displayName": "PlainScribe",
+  "version": "1.0.0",
+  "description": "Turn audio and video into timestamped transcripts, find exact quotes, and download translated subtitles with your PlainScribe account.",
+  "author": {
+    "name": "PlainScribe",
+    "url": "https://www.plainscribe.com"
+  },
+  "homepage": "https://www.plainscribe.com/claude",
+  "privacyPolicyUrl": "https://www.plainscribe.com/privacy#claude",
+  "repository": "https://github.com/btahir/plainscribe-mcp",
+  "license": "MIT",
+  "keywords": ["transcription", "speech-to-text", "subtitles", "srt", "vtt", "translation", "interviews"],
+  "icon": "./.claude-plugin/icon.png"
+}
